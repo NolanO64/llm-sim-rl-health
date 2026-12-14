@@ -182,3 +182,7 @@ direct-training summaries. Each has a runnable script, results note and saved
 aggregate or synthetic evidence. No new API calls are needed for these checks.
 Large synthetic evaluation artifacts are compressed; restore their exact bytes
 with `python experiments/restore_evidence.py` before inspecting historical data.
+
+## License
+
+The project's original source code and associated software documentation are available under the [MIT License](LICENSE). This license excludes the thesis, datasets, generated outputs, and third-party materials.
